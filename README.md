@@ -4,7 +4,9 @@
 📍 **Abu Dhabi, UAE**  
 
 💡 **About Me**  
-With nearly **two decades of experience**, I specialize in **developing mission-critical, system-based solutions** across **AI, Data Science, Software Architecture, and Enterprise Application Development**. My expertise spans **high-performance computing, predictive analytics, DevOps, and AI-powered decision-making systems**.  
+  With nearly **two decades of experience**, I specialize in **developing mission-critical, system-based solutions** across 
+  **AI, Data Science, Software Architecture, and Enterprise Application Development**. 
+  My expertise spans **high-performance computing, predictive analytics, DevOps, and AI-powered decision-making systems**.  
 
 🔍 **What I Do:**  
 - **AI & Data Science:** Building **predictive models, machine learning automation, and business intelligence solutions**.
