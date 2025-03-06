@@ -7,11 +7,15 @@
 With nearly **two decades of experience**, I specialize in **developing mission-critical, system-based solutions** across **AI, Data Science, Software Architecture, and Enterprise Application Development**. My expertise spans **high-performance computing, predictive analytics, DevOps, and AI-powered decision-making systems**.  
 
 🔍 **What I Do:**  
-**AI & Data Science:** Building **predictive models, machine learning automation, and business intelligence solutions**.  
-**Big Data & Distributed Systems:** Working with **Apache Spark, Hadoop, and NoSQL databases** to handle large-scale data processing.  
-**Software Architecture & Design Patterns:** Crafting **scalable, maintainable enterprise applications** with **modern design patterns and best practices**.  
-**Enterprise & System Development:** Designing **high-reliability, mission-critical applications** for **aerospace, military, banking, and consulting domains**.  
-**DevOps & Cloud Infrastructure:** Implementing **containerized deployments**, **CI/CD pipelines**, and **scalable cloud solutions**.  
+- **AI & Data Science:** Building **predictive models, machine learning automation, and business intelligence solutions**.
+ 
+- **Big Data & Distributed Systems:** Working with **Apache Spark, Hadoop, and NoSQL databases** to handle large-scale data processing.
+ 
+- **Software Architecture & Design Patterns:** Crafting **scalable, maintainable enterprise applications** with **modern design patterns and best practices**.  
+
+- **Enterprise & System Development:** Designing **high-reliability, mission-critical applications** for **aerospace, military, banking, and consulting domains**.  
+
+- **DevOps & Cloud Infrastructure:** Implementing **containerized deployments**, **CI/CD pipelines**, and **scalable cloud solutions**.  
 
 🔧 **Tech Stack :**  
 - **Programming:** Java, .NET (C#), Python, Rust, Go, PHP, Perl, JavaScript  
