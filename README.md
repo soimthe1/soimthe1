@@ -1,44 +1,53 @@
-# 👋 Hi, I'm Ammar Khalil!
+# Hi, I'm Ammar 👋
 
-🚀 **Software Enthusiast | Data Science Specialist | AI & ML Practitioner | Big Data & System Architect**  
-📍 **Abu Dhabi, UAE**  
+**Software engineer for 20+ years. Agentic developer today.**
 
-💡 **About Me**  
-  With nearly **two decades of experience**, I specialize in **developing mission-critical, system-based solutions** across 
-  **AI, Data Science, Software Architecture, and Enterprise Application Development**. 
-  My expertise spans **high-performance computing, predictive analytics, DevOps, and AI-powered decision-making systems**.  
+I started out writing Java core-banking systems by hand. Today I build AI, data and monitoring platforms with coding agents (Claude Code, Codex), under written contracts and with tests as the gate. Agents write much of my code. I'm still accountable for every line that ships.
 
-🔍 **What I Do:**  
-- **AI & Data Science:** Building **predictive models, machine learning automation, and business intelligence solutions**.
- 
-- **Big Data & Distributed Systems:** Working with **Apache Spark, Hadoop, and NoSQL databases** to handle large-scale data processing.
- 
-- **Software Architecture & Design Patterns:** Crafting **scalable, maintainable enterprise applications** with **modern design patterns and best practices**.  
+- 🏛️ Building production systems for a UAE government defence organisation, many of them air-gapped and on-premises
+- 🤖 Agentic development: reusable engineering templates, `CLAUDE.md` / `AGENTS.md` contracts, verification before trust
+- 🧠 Applied AI that stays honest: rules decide, LLMs explain, deterministic fallbacks always on
+- 🌍 Based in Abu Dhabi · open to relocation in Europe
 
-- **Enterprise & System Development:** Designing **high-reliability, mission-critical applications** for **aerospace, military, banking, and consulting domains**.  
+---
 
-- **DevOps & Cloud Infrastructure:** Implementing **containerized deployments**, **CI/CD pipelines**, and **scalable cloud solutions**.  
+### 🚀 Featured projects
 
-🔧 **Tech Stack :**  
-- **Programming:** Java, .NET (C#), Python, Rust, Go, PHP, Perl, JavaScript  
-- **Data & AI:** Machine Learning, Deep Learning, Apache Spark, Hadoop, NoSQL  
-- **Architecture & DevOps:** Microservices, Kubernetes, Docker, CI/CD, Cloud Infrastructure  
-- **Databases:** DB2, Sybase, MySQL, PostgreSQL, SQL Server, NoSQL Databases  
+| Project | What it does |
+|---|---|
+| **[agentic-studio](https://github.com/soimthe1/agentic-studio)** | Describe an AI agent in plain English or Arabic and get a working, tested agent |
+| **[veracity-sql-rag](https://github.com/soimthe1/veracity-sql-rag)** | Self-hosted RAG for SQL databases: ask in plain English, get answers grounded in your data |
+| **[sandtable](https://github.com/soimthe1/sandtable)** | AI-assisted course-of-action drafting and red-team wargaming |
+| **[quant-hedge-fund-13f-data-validator](https://github.com/soimthe1/quant-hedge-fund-13f-data-validator)** | Fetches and validates SEC EDGAR 13F filings, hedge-fund style |
+| **[wms-mbtiles-server](https://github.com/soimthe1/wms-mbtiles-server)** · **[tms-mbtiles-server](https://github.com/soimthe1/tms-mbtiles-server)** | Lightweight servers that make MBTiles usable over WMS and TMS |
 
-📜 **Certifications & Specializations:**  
-✔ **Applied Data Science with Python** – University of Michigan *(2024)*  
-✔ **Rust Programming Specialization** – Duke University *(2024)*  
-✔ **Big Data & Spark Foundations** – IBM *(In Progress)*  
-✔ **Professional Scrum Master (PSM-1)**  
-✔ **ITILv3 & PRINCE2 Practitioner**  
+### 🔜 Coming soon
 
-📢 **Let’s Connect!**  
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](http://www.linkedin.com/in/ammar-khalil)  
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/soimthe1)  
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:soimthe1@gmail.com)  
+| Project | What it does |
+|---|---|
+| **Unified data-monitoring platform** | AI-assisted monitoring for the major relational databases plus graph, vector, time-series and document stores, with root-cause analysis and ready-to-run fixes |
+| **Geospatial workstation** | CesiumJS 3D globe with terrain, rich spatial analytics, military symbology, reverse geocoding and AI-powered scenario planning |
+| **IIS monitoring platform** | AI-powered monitoring for IIS web farms, with analytics and predictive maintenance |
+| **Active Directory intelligence** | End-to-end AD management: certificates, domain controllers, accounts, login analysis, threat detection and triage |
 
-🔄 **Always Learning:** Advancing my knowledge in **AI, Machine Learning, Big Data Analytics, High-Performance Systems, and Enterprise Application Design**.
+---
 
+### 🛠️ What I work with
 
+- **Languages:** C# / .NET · Python · TypeScript · Java · Go · Rust · SQL
+- **Back end:** FastAPI · ASP.NET · REST APIs · PostgreSQL · SQL Server · Oracle · Neo4j · Qdrant · InfluxDB · ClickHouse
+- **Front end:** React · TypeScript · WinForms / DevExpress
+- **AI:** local LLMs (Ollama, vLLM) · RAG · agents and tool calling · guardrailed Text-to-SQL
+- **Delivery:** Docker · GitLab CI · k3s · automated testing (pytest, Playwright, JUnit)
 
+---
 
+### 📐 How I build
+
+> AI accelerates execution. Engineering judgement remains accountable for the outcome.
+
+- One engineering standard rolled out across 16 projects
+- 1,618 automated tests on a single platform
+- Refactors accepted only on evidence, e.g. 15% less code with byte-identical output
+
+📫 [LinkedIn](https://linkedin.com/in/ammar-khalil) · ammarkhaleel@hotmail.com
